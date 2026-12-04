@@ -1,0 +1,11 @@
+# Hugging Face
+https://huggingface.co/docs/transformers/quicktour
+https://huggingface.co/docs/transformers/en/main_classes/tokenizer
+
+# LangChain
+https://docs.langchain.com/oss/python/langchain/models
+https://docs.langchain.com/oss/python/langchain/messages
+https://docs.langchain.com/oss/python/langchain/chunking
+https://docs.langchain.com/oss/python/integrations/embeddings
+https://docs.langchain.com/oss/python/integrations/vectorstores
+https://docs.langchain.com/oss/python/integrations/document_loaders
